@@ -1,0 +1,44 @@
+@import "sass-essentials";
+
+.footer-navigation {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: end;
+  font-size: $h6-font-size;
+  margin-block: 0.4rem 0.8rem;
+
+  &__items {
+    list-style-type: '';
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    gap: 0.8rem clamp(1.2rem, 2vw, 1.8rem);
+  }
+
+  &__item {
+    // flex-grow: 1;
+  }
+
+  &__link {
+    @include link();
+
+    padding-block: 0.4rem;
+    font-weight: 300;
+
+    &,
+    &:active {
+      text-decoration-color: transparent;
+    }
+
+    &[aria-current*="page"],
+    .footer-navigation__item--active-trail & {
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      text-decoration-color: var(--fava-decoration);
+    }
+  }
+}

@@ -4,6 +4,9 @@
   text-decoration: underline;
   text-decoration-skip-ink: auto;
   text-underline-position: under;
+  text-decoration-thickness: .04rem;
+  text-underline-offset: .08em;
+  font-weight: 400;
 
   @if $style == "inverse" {
     &, &:active {
@@ -18,13 +21,13 @@
   } @else {
     // Default
     &, &:active {
-      color: $color-base-link;
-      text-decoration-color: $color-base-link-underline;
+      color: var(--fava-link);
+      text-decoration-color: var(--fava-decoration);
     }
     &:hover,
     &:focus {
-      color: $color-base-link-hover;
-      text-decoration-color: $color-base-link-underline-hover;
+      color: var(--fava-link-hover);
+      text-decoration-color: var(--fava-decoration-hover);
     }
   }
 }
